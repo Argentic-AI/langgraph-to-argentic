@@ -10,7 +10,7 @@ import sys
 from langchain_core.tools import tool
 
 # You name the model in the environment. Nothing here picks one. See README.md.
-MODEL_VARS = ("ARGENTIC_MODEL_ID", "ARGENTIC_MODEL_BASE_URL", "ARGENTIC_PRICE_IN", "ARGENTIC_PRICE_OUT", "MODEL_KEY")
+MODEL_VARS = ("ARGENTIC_MODEL_ID", "ARGENTIC_MODEL_BASE_URL", "MODEL_KEY")
 
 
 def require_model_env() -> None:
