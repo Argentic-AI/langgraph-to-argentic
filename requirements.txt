@@ -8,4 +8,4 @@ langchain-openai>=1.0
 
 # after.py: the Argentic client with its LangChain adapter, pinned to a commit of
 # https://github.com/Argentic-AI/argentic-plugins (adapters/python).
-argentic-ai[langchain] @ git+https://github.com/Argentic-AI/argentic-plugins@3d568aaf000b249531c9f1ce2b353192d85dc944#subdirectory=adapters/python
+argentic-ai[langchain] @ git+https://github.com/Argentic-AI/argentic-plugins@096fec86f48deb729c5e678b39520ca6046f685e#subdirectory=adapters/python
